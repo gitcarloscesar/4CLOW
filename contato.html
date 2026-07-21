@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contato — 4Clow | Marketing, Publicidade & Tecnologia</title>
+<meta name="description" content="Fale com a 4Clow e vamos arquitetar a solução sob medida para o seu negócio." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M58 4 L18 56 L44 56 L38 96 L84 40 L54 40 Z"/></svg>4Clow</a>
+    <nav class="nav">
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="contato.html" class="btn btn-primary">Fale conosco <span class="btn-arrow">→</span></a>
+        <button class="nav-toggle" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Início</a> / Contato</div>
+      <span class="eyebrow">Vamos conversar</span>
+      <h1>Conte o problema. <span class="gradient-text">A gente arquiteta</span> a solução.</h1>
+      <p class="lede">Preencha o formulário com o contexto do seu projeto — marketing, tecnologia ou os dois — e nossa equipe retorna com os próximos passos.</p>
+    </div>
+  </section>
+
+  <!-- FORMULÁRIO + INFO -->
+  <section>
+    <div class="container">
+      <div class="grid-2" style="gap:56px; align-items:start;">
+
+        <div class="card reveal">
+          <h3 style="margin-bottom:24px;">Solicitar uma conversa</h3>
+          <form id="contact-form">
+            <div class="form-grid">
+              <div class="field">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+              </div>
+              <div class="field">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="voce@empresa.com" required />
+              </div>
+              <div class="field">
+                <label for="telefone">Telefone / WhatsApp</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" />
+              </div>
+              <div class="field">
+                <label for="empresa">Empresa</label>
+                <input type="text" id="empresa" name="empresa" placeholder="Nome da empresa" />
+              </div>
+              <div class="field full">
+                <label for="interesse">Área de interesse</label>
+                <select id="interesse" name="interesse">
+                  <option value="marketing">Marketing & Publicidade</option>
+                  <option value="tecnologia">Tecnologia & Desenvolvimento</option>
+                  <option value="hibrido">Solução sob demanda (marketing + tecnologia)</option>
+                  <option value="outro">Ainda não sei</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="mensagem">Conte um pouco sobre o desafio</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Qual problema você quer resolver?" required></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="margin-top:26px;">Enviar mensagem <span class="btn-arrow">→</span></button>
+            <p class="form-note" id="form-feedback">Respondemos em até 1 dia útil. Este formulário é ilustrativo e ainda não está conectado a um backend — para uso real, integre a um serviço de envio de formulários ou ao seu CRM.</p>
+          </form>
+        </div>
+
+        <div class="card reveal contact-info-card">
+          <h3>Outros canais</h3>
+          <div class="contact-info-item">
+            <div class="icon">@</div>
+            <div>
+              <h4>E-mail</h4>
+              <a href="mailto:contato@4clow.com.br">contato@4clow.com.br</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="icon">☎</div>
+            <div>
+              <h4>WhatsApp / Telefone</h4>
+              <a href="tel:+5500000000000">+55 (00) 00000-0000</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="icon">◎</div>
+            <div>
+              <h4>Localização</h4>
+              <p>São Paulo, SP — atendimento remoto para todo o Brasil</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="icon">⏱</div>
+            <div>
+              <h4>Horário de atendimento</h4>
+              <p>Segunda a sexta, 9h às 18h</p>
+            </div>
+          </div>
+          <div class="social-row" style="margin-top:8px;">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Behance">Be</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M58 4 L18 56 L44 56 L38 96 L84 40 L54 40 Z"/></svg>4Clow</a>
+        <p>Agência 360 de marketing, publicidade e tecnologia. Arquitetamos soluções sob demanda em marca, web e mobile.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Behance">Be</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="portfolio.html">Portfólio</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="servicos.html">Marketing & Publicidade</a></li>
+          <li><a href="servicos.html">Desenvolvimento Web</a></li>
+          <li><a href="servicos.html">Aplicativos Mobile</a></li>
+          <li><a href="servicos.html">Soluções sob demanda</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="mailto:contato@4clow.com.br">contato@4clow.com.br</a></li>
+          <li><a href="tel:+5500000000000">+55 (00) 00000-0000</a></li>
+          <li>São Paulo, SP</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 4Clow. Todos os direitos reservados.</span>
+      <span>Site em construção — conteúdo de exemplo</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

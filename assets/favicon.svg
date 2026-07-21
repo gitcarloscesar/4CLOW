@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7a29"/>
+      <stop offset="100%" stop-color="#e8342a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="47" fill="#0a0a0d" stroke="url(#ring)" stroke-width="3"/>
+  <path d="M58 14 L26 56 L46 56 L41 86 L76 42 L52 42 Z" fill="#f4f2ec"/>
+</svg>
